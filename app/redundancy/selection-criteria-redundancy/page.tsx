@@ -3,12 +3,6 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "How is fair selection for redundancy done? — Employment Rights Explained",
-  description: "Fair redundancy selection uses objective criteria like skills, performance, or LIFO (last in, first out).",
-  alternates: { canonical: "https://employmentrightsexplained.co.uk/redundancy/selection-criteria-redundancy" },
-};
-
-export const metadata: Metadata = {
-  title: "How is fair selection for redundancy done? — Employment Rights Explained",
   description: "Fair redundancy selection uses objective criteria. LIFO, performance, and skills are common—but must be applied fairly.",
   alternates: { canonical: "https://employmentrightsexplained.co.uk/redundancy/selection-criteria-redundancy" },
 };

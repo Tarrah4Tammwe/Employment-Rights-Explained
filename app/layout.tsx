@@ -102,6 +102,17 @@ export default function RootLayout({
 
         <main className="max-w-4xl mx-auto px-4 py-8">
           {children}
+          <div style={{ margin: '2rem 0 0' }}>
+            <ins
+              className="adsbygoogle"
+              style={{ display: 'block' }}
+              data-ad-client="ca-pub-8935274984783226"
+              data-ad-slot="9571238459"
+              data-ad-format="auto"
+              data-full-width-responsive="true"
+            />
+            <script dangerouslySetInnerHTML={{ __html: '(adsbygoogle = window.adsbygoogle || []).push({});' }} />
+          </div>
         </main>
 
         <footer className="bg-slate-900 text-slate-200 mt-16 py-8">

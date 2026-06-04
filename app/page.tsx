@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import AdUnit from "@/components/AdUnit";
 
 const allAnswers = [
   { slug: "what-is-unfair-dismissal", title: "What is unfair dismissal?", category: "dismissal" },
@@ -118,8 +119,8 @@ export default function Home() {
         </div>
       )}
 
-      <div className="bg-slate-100 p-4 rounded-lg my-12 text-center text-xs text-slate-500">
-        Advertisement
+      <div className="my-8">
+        <AdUnit slot="2572172105" format="horizontal" />
       </div>
     </div>
   );
